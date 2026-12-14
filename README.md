@@ -1,3 +1,5 @@
+<img align="right" src="cover.jpg" width="180" alt="SteadyCam · F8">
+
 # 稳镜 · SteadyCam
 
 在《SEND MORE MEN》里接管一个兵，想看清他身边的情况，鼠标一挪到屏幕边上，镜头也跟着跑。稳镜改的就是这里。附身后，镜头跟着人走，鼠标移到多远都不会把画面带跑。想对比一下，按 **F8** 就能切回原版。
