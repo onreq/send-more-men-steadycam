@@ -4,14 +4,22 @@
 
 在《SEND MORE MEN》里接管一个兵，想看清他身边的情况，鼠标一挪到屏幕边上，镜头也跟着跑。稳镜改的就是这里。附身后，镜头跟着人走，鼠标移到多远都不会把画面带跑。想对比一下，按 **F8** 就能切回原版。
 
-**[下载 SteadyCam v1.2.1](https://github.com/onreq/send-more-men-steadycam/raw/main/downloads/v1.2.1/SteadyCam-v1.2.1.zip)** · [SHA-256](downloads/v1.2.1/SteadyCam-v1.2.1.zip.sha256) · [English](#english)
+## 下载
 
-适用于 Windows Steam 版 **1.11.3** 的单机战斗。联网对战保留原版镜头。
+Windows · Steam · 单机战斗 · [English](#english)
+
+镜头的跟随、转向和缩放方式保持不变。联网对战保留原版镜头。请按游戏版本下载对应的 ZIP。
+
+| Steam 游戏版本 / Game version | 下载 / Download | 校验 / Checksum |
+| --- | --- | --- |
+| **1.11.5** | [SteadyCam-v1.2.3.zip](https://github.com/onreq/send-more-men-steadycam/raw/main/downloads/v1.2.3/SteadyCam-v1.2.3.zip) | [SHA-256](https://github.com/onreq/send-more-men-steadycam/raw/main/downloads/v1.2.3/SteadyCam-v1.2.3.zip.sha256) |
+| 1.11.4 | [SteadyCam-v1.2.2.zip](https://github.com/onreq/send-more-men-steadycam/raw/main/downloads/v1.2.2/SteadyCam-v1.2.2.zip) | [SHA-256](https://github.com/onreq/send-more-men-steadycam/raw/main/downloads/v1.2.2/SteadyCam-v1.2.2.zip.sha256) |
+| 1.11.3 | [SteadyCam-v1.2.1.zip](https://github.com/onreq/send-more-men-steadycam/raw/main/downloads/v1.2.1/SteadyCam-v1.2.1.zip) | [SHA-256](https://github.com/onreq/send-more-men-steadycam/raw/main/downloads/v1.2.1/SteadyCam-v1.2.1.zip.sha256) |
 
 ## 安装
 
 1. 安装 [Node.js](https://nodejs.org/) 22 或更高版本，完全退出游戏。
-2. 把上方的 `SteadyCam-v1.2.1.zip` 完整解压。打开 `SteadyCam` 文件夹，保留里面的 `src` 和 `tools`。
+2. 完整解压安装包。打开 `SteadyCam` 文件夹，保留里面的 `src` 和 `tools`。
 3. 双击 `Install-or-Restore.cmd`，按 **1** 安装。找不到游戏时，把含有 `SendMoreMen.exe` 的游戏文件夹拖到这个脚本上。
 4. 进入单机战斗，接管一个单位。滚轮拉近、拉远，按 **F8** 在两种镜头间切换。重启游戏后稳镜默认开启。
 
@@ -29,7 +37,7 @@
 
 SteadyCam keeps the camera on the unit you control in single-player battles. Moving the pointer to the edge of the screen no longer pans across the map. Press **F8** to compare it with the original camera.
 
-**[Download SteadyCam v1.2.1](https://github.com/onreq/send-more-men-steadycam/raw/main/downloads/v1.2.1/SteadyCam-v1.2.1.zip)** · Windows · Steam version **1.11.3** · Single-player only
+**Windows · Single-player only.** Use the [download table](#下载) above. Steam **1.11.5** needs **v1.2.3**. Steam **1.11.4** needs **v1.2.2**. Follow, turn and zoom behavior is unchanged.
 
 1. Install [Node.js](https://nodejs.org/) 22 or later and close the game.
 2. Extract the entire ZIP. Keep `src` and `tools` next to `Install-or-Restore.cmd`.
