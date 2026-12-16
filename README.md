@@ -8,11 +8,12 @@
 
 Windows · Steam · 单机战斗 · [English](#english)
 
-镜头的跟随、转向和缩放方式保持不变。联网对战保留原版镜头。请按游戏版本下载对应的 ZIP。
+Steam **1.11.8** 请下载 **v1.2.5**，退出游戏后用新版安装器按 **1** 重新安装。镜头跟随、转向和缩放设置不变，联网对战保留原版镜头。
 
 | Steam 游戏版本 / Game version | 下载 / Download | 校验 / Checksum |
 | --- | --- | --- |
-| **1.11.7** | [SteadyCam-v1.2.4.zip](https://github.com/onreq/send-more-men-steadycam/raw/main/downloads/v1.2.4/SteadyCam-v1.2.4.zip) | [SHA-256](https://github.com/onreq/send-more-men-steadycam/raw/main/downloads/v1.2.4/SteadyCam-v1.2.4.zip.sha256) |
+| **1.11.8** | [SteadyCam-v1.2.5.zip](https://github.com/onreq/send-more-men-steadycam/raw/main/downloads/v1.2.5/SteadyCam-v1.2.5.zip) | [SHA-256](https://github.com/onreq/send-more-men-steadycam/raw/main/downloads/v1.2.5/SteadyCam-v1.2.5.zip.sha256) |
+| 1.11.7 | [SteadyCam-v1.2.4.zip](https://github.com/onreq/send-more-men-steadycam/raw/main/downloads/v1.2.4/SteadyCam-v1.2.4.zip) | [SHA-256](https://github.com/onreq/send-more-men-steadycam/raw/main/downloads/v1.2.4/SteadyCam-v1.2.4.zip.sha256) |
 | 1.11.5 | [SteadyCam-v1.2.3.zip](https://github.com/onreq/send-more-men-steadycam/raw/main/downloads/v1.2.3/SteadyCam-v1.2.3.zip) | [SHA-256](https://github.com/onreq/send-more-men-steadycam/raw/main/downloads/v1.2.3/SteadyCam-v1.2.3.zip.sha256) |
 | 1.11.4 | [SteadyCam-v1.2.2.zip](https://github.com/onreq/send-more-men-steadycam/raw/main/downloads/v1.2.2/SteadyCam-v1.2.2.zip) | [SHA-256](https://github.com/onreq/send-more-men-steadycam/raw/main/downloads/v1.2.2/SteadyCam-v1.2.2.zip.sha256) |
 | 1.11.3 | [SteadyCam-v1.2.1.zip](https://github.com/onreq/send-more-men-steadycam/raw/main/downloads/v1.2.1/SteadyCam-v1.2.1.zip) | [SHA-256](https://github.com/onreq/send-more-men-steadycam/raw/main/downloads/v1.2.1/SteadyCam-v1.2.1.zip.sha256) |
@@ -38,7 +39,7 @@ Windows · Steam · 单机战斗 · [English](#english)
 
 SteadyCam keeps the camera on the unit you control in single-player battles. Moving the pointer to the edge of the screen no longer pans across the map. Press **F8** to compare it with the original camera.
 
-**Windows · Single-player only.** Use the [download table](#下载) above. For Steam **1.11.7**, download **v1.2.4**. Follow, turn and zoom behavior is unchanged.
+**Windows · Single-player only.** For Steam **1.11.8**, download **v1.2.5** from the [table above](#下载). Reinstall after the game update. Follow, turn and zoom behavior is unchanged.
 
 1. Install [Node.js](https://nodejs.org/) 22 or later and close the game.
 2. Extract the entire ZIP. Keep `src` and `tools` next to `Install-or-Restore.cmd`.
