@@ -2,17 +2,19 @@
 
 # 稳镜 · SteadyCam
 
-在《SEND MORE MEN》里接管一个兵，想看清他身边的情况，鼠标一挪到屏幕边上，镜头也跟着跑。稳镜改的就是这里。附身后，镜头跟着人走，鼠标移到多远都不会把画面带跑。想对比一下，按 **F8** 就能切回原版。
+接管远程单位后，想把准星往远处挪一点，又怕看不见自己脚下？稳镜会让镜头跟着角色走，转身时在前方留一点空，方便同时看清自己和目标。
 
 ## 下载
 
 Windows · Steam · 单机战斗 · [English](#english)
 
-Steam **1.11.8** 请下载 **v1.2.5**，退出游戏后用新版安装器按 **1** 重新安装。镜头跟随、转向和缩放设置不变，联网对战保留原版镜头。
+**1.11.8 还需要稳镜吗？** 原版现在已经能在鼠标停下时停止平移。平时只看两军对战，或只想解决鼠标贴边后画面继续移动的问题，可以直接用原版。想在远处瞄准时看见自己，或把镜头拉得更远，可以试试稳镜。接管单位后按 **F8** 对比两种镜头。
+
+Steam **1.11.8** 请下载 **v1.2.6**。本版修正了简体中文界面下的 F8 提示。退出游戏后用新版安装器按 **1** 安装或更新。联网对战保留原版镜头。
 
 | Steam 游戏版本 / Game version | 下载 / Download | 校验 / Checksum |
 | --- | --- | --- |
-| **1.11.8** | [SteadyCam-v1.2.5.zip](https://github.com/onreq/send-more-men-steadycam/raw/main/downloads/v1.2.5/SteadyCam-v1.2.5.zip) | [SHA-256](https://github.com/onreq/send-more-men-steadycam/raw/main/downloads/v1.2.5/SteadyCam-v1.2.5.zip.sha256) |
+| **1.11.8** | [SteadyCam-v1.2.6.zip](https://github.com/onreq/send-more-men-steadycam/raw/main/downloads/v1.2.6/SteadyCam-v1.2.6.zip) | [SHA-256](https://github.com/onreq/send-more-men-steadycam/raw/main/downloads/v1.2.6/SteadyCam-v1.2.6.zip.sha256) |
 | 1.11.7 | [SteadyCam-v1.2.4.zip](https://github.com/onreq/send-more-men-steadycam/raw/main/downloads/v1.2.4/SteadyCam-v1.2.4.zip) | [SHA-256](https://github.com/onreq/send-more-men-steadycam/raw/main/downloads/v1.2.4/SteadyCam-v1.2.4.zip.sha256) |
 | 1.11.5 | [SteadyCam-v1.2.3.zip](https://github.com/onreq/send-more-men-steadycam/raw/main/downloads/v1.2.3/SteadyCam-v1.2.3.zip) | [SHA-256](https://github.com/onreq/send-more-men-steadycam/raw/main/downloads/v1.2.3/SteadyCam-v1.2.3.zip.sha256) |
 | 1.11.4 | [SteadyCam-v1.2.2.zip](https://github.com/onreq/send-more-men-steadycam/raw/main/downloads/v1.2.2/SteadyCam-v1.2.2.zip) | [SHA-256](https://github.com/onreq/send-more-men-steadycam/raw/main/downloads/v1.2.2/SteadyCam-v1.2.2.zip.sha256) |
@@ -37,9 +39,9 @@ Steam **1.11.8** 请下载 **v1.2.5**，退出游戏后用新版安装器按 **1
 
 ## English
 
-SteadyCam keeps the camera on the unit you control in single-player battles. Moving the pointer to the edge of the screen no longer pans across the map. Press **F8** to compare it with the original camera.
+**Do I still need SteadyCam?** In Steam 1.11.8, the default camera stops when your mouse stops, even at the edge of the screen. If you mainly watch battles, you can skip this mod. Use SteadyCam if you want to keep your unit in view while aiming far away or zoom out farther. Press **F8** while controlling a unit to compare both cameras.
 
-**Windows · Single-player only.** For Steam **1.11.8**, download **v1.2.5** from the [table above](#下载). Reinstall after the game update. Follow, turn and zoom behavior is unchanged.
+**Windows · Single-player only.** For Steam **1.11.8**, download **v1.2.6** from the [table above](#下载). This build fixes the F8 message in Simplified Chinese. Run the new installer after updating the game.
 
 1. Install [Node.js](https://nodejs.org/) 22 or later and close the game.
 2. Extract the entire ZIP. Keep `src` and `tools` next to `Install-or-Restore.cmd`.
