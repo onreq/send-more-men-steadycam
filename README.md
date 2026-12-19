@@ -8,13 +8,14 @@
 
 Windows · Steam · 单机战斗 · [English](#english)
 
-**1.11.11 还需要稳镜吗？** 原版现在已经能在鼠标停下时停止平移。平时只看两军对战，或只想解决鼠标贴边后画面继续移动的问题，可以直接用原版。想在远处瞄准时看见自己，或把镜头拉得更远，可以试试稳镜。接管单位后按 **F8** 对比两种镜头。
+**1.12.0 还需要稳镜吗？** 原版现在已经能在鼠标停下时停止平移。平时只看两军对战，或只想解决鼠标贴边后画面继续移动的问题，可以直接用原版。想在远处瞄准时看见自己，或把镜头拉得更远，可以试试稳镜。接管单位后按 **F8** 对比两种镜头。
 
-Steam **1.11.11** 请下载 **v1.2.7**。开启稳镜时，瞄准沿用平时的缩放倍率。按 **F8** 切回原版，瞄准时会使用游戏单独设置的倍率。退出游戏后用新版安装器按 **1** 安装或更新。联网对战保留原版镜头。
+Steam **1.12.0** 请下载 **v1.2.8**。开启稳镜时，瞄准沿用平时的缩放倍率。按 **F8** 切回原版，瞄准时会使用游戏单独设置的倍率。退出游戏后用新版安装器按 **1** 安装或更新。联网对战保留原版镜头。
 
 | Steam 游戏版本 / Game version | 下载 / Download | 校验 / Checksum |
 | --- | --- | --- |
-| **1.11.11** | [SteadyCam-v1.2.7.zip](https://github.com/onreq/send-more-men-steadycam/raw/main/downloads/v1.2.7/SteadyCam-v1.2.7.zip) | [SHA-256](https://github.com/onreq/send-more-men-steadycam/raw/main/downloads/v1.2.7/SteadyCam-v1.2.7.zip.sha256) |
+| **1.12.0** | [SteadyCam-v1.2.8.zip](https://github.com/onreq/send-more-men-steadycam/raw/main/downloads/v1.2.8/SteadyCam-v1.2.8.zip) | [SHA-256](https://github.com/onreq/send-more-men-steadycam/raw/main/downloads/v1.2.8/SteadyCam-v1.2.8.zip.sha256) |
+| 1.11.11 | [SteadyCam-v1.2.7.zip](https://github.com/onreq/send-more-men-steadycam/raw/main/downloads/v1.2.7/SteadyCam-v1.2.7.zip) | [SHA-256](https://github.com/onreq/send-more-men-steadycam/raw/main/downloads/v1.2.7/SteadyCam-v1.2.7.zip.sha256) |
 | 1.11.8 | [SteadyCam-v1.2.6.zip](https://github.com/onreq/send-more-men-steadycam/raw/main/downloads/v1.2.6/SteadyCam-v1.2.6.zip) | [SHA-256](https://github.com/onreq/send-more-men-steadycam/raw/main/downloads/v1.2.6/SteadyCam-v1.2.6.zip.sha256) |
 | 1.11.7 | [SteadyCam-v1.2.4.zip](https://github.com/onreq/send-more-men-steadycam/raw/main/downloads/v1.2.4/SteadyCam-v1.2.4.zip) | [SHA-256](https://github.com/onreq/send-more-men-steadycam/raw/main/downloads/v1.2.4/SteadyCam-v1.2.4.zip.sha256) |
 | 1.11.5 | [SteadyCam-v1.2.3.zip](https://github.com/onreq/send-more-men-steadycam/raw/main/downloads/v1.2.3/SteadyCam-v1.2.3.zip) | [SHA-256](https://github.com/onreq/send-more-men-steadycam/raw/main/downloads/v1.2.3/SteadyCam-v1.2.3.zip.sha256) |
@@ -40,9 +41,9 @@ Steam **1.11.11** 请下载 **v1.2.7**。开启稳镜时，瞄准沿用平时的
 
 ## English
 
-**Do I still need SteadyCam?** In Steam 1.11.11, the default camera stops when your mouse stops, even at the edge of the screen. If you mainly watch battles, you can skip this mod. Use SteadyCam if you want to keep your unit in view while aiming far away or zoom out farther. Press **F8** while controlling a unit to compare both cameras.
+**Do I still need SteadyCam?** In Steam 1.12.0, the default camera stops when your mouse stops, even at the edge of the screen. If you mainly watch battles, you can skip this mod. Use SteadyCam if you want to keep your unit in view while aiming far away or zoom out farther. Press **F8** while controlling a unit to compare both cameras.
 
-**Windows · Single-player only.** For Steam **1.11.11**, download **v1.2.7** from the [table above](#下载). SteadyCam keeps your normal zoom level when aiming. Press **F8** to switch back to the game’s separate aim zoom setting. Run the new installer after updating the game.
+**Windows · Single-player only.** For Steam **1.12.0**, download **v1.2.8** from the [table above](#下载). SteadyCam keeps your normal zoom level when aiming. Press **F8** to switch back to the game’s separate aim zoom setting. Run the new installer after updating the game.
 
 1. Install [Node.js](https://nodejs.org/) 22 or later and close the game.
 2. Extract the entire ZIP. Keep `src` and `tools` next to `Install-or-Restore.cmd`.
